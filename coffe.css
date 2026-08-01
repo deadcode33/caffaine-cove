@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Orbitron:wght@400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Orbitron:wght@400..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+:root{
+    --bg-color:rgb(237, 235, 235);
+    --bg-secondary:rgb(248, 248, 248);
+    --dark-gray:rgb(101, 100, 100);
+    --light-brown:rgb(244, 244, 162);
+    --black:rgb(34, 34, 34);
+}
+
+body{
+    font-family: "Libre Baskerville" , serif;
+    /* background-color: var(--bg-color); */
+}
+
+h1,h2,h3{
+    font-family: "Oswald" serif;
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+#header{
+    position: fixed;
+    background-color: white;
+    width:100%;
+    border-bottom:0.5px inset ;
+}
+
+
+#header .navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    height: 90px;
+
+   
+    
+
+}
+
+#header .navbar .logo{
+    width: 300px;
+
+} 
+
+#header .navbar ul{
+    display: flex;
+}
+
+#header .navbar ul li a{
+    color: var(--dark-gray);
+    font-size: 18px;
+    margin: 0 20px;
+    justify-content: space-between;
+    font-weight: 500px;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+
+
+}
+
+#header .navbar ul li a:hover{
+    color:var(--light-brown);
+    transition: all 0.5s ease;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+#home{
+    background:url(./home-bg.png) center no-repeat ;
+    background-size: 100%;
+    background-color: var(--bg-color);
+
+}
+
+#home .home-content{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) ;
+    min-height: 100vh;
+    gap: 13rem;
+    align-items: center;
+    padding-top: 50px;
+    gap:3rem;
+
+}
+
+#home .home-content .content-text h1{
+    padding-bottom: 20px;
+    padding-top: 10px;
+    font-size: 40px;
+}
+#home .home-content .content-text p{
+    font-size: large;
+    padding-bottom: 20px;
+}
+
+#home .home-content .content-text .btn{
+    margin-top: 2rem;
+    background-color: var(--light-brown);
+    padding: 15px 25px;
+    border-radius: 20px;
+    position: relative;
+    top: 10px;
+    color: rgb(55, 53, 53);
+} 
+#home .home-content .content-text .btn i{
+    margin-left: 5px;
+
+
+}
+#home .home-content .content-text .btn:hover{
+   transition: 0.5s; 
+   background-color: var(--dark-gray);
+    
+}
+
+#home .home-content .img{
+    display: block;
+    height: 550px;
+
+}    

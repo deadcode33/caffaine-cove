@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Oswald:wght@200..700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+:root{
+    --bg-color:rgb(237,235,235);
+    --bg-secondary:rgb(248,248,248);
+    --dark-gray:rgb(101,100,100);
+    --light-brown:rgb(244,244,162);
+    --black:rgb(34,34,34);
+}
+
+body{
+    font-family:"Libre Baskerville",serif;
+    background-color:var(--bg-color);
+}
+
+h1,h2,h3{
+    font-family:"Oswald",sans-serif;
+}
+
+ul{
+    list-style:none;
+}
+
+a{
+    text-decoration:none;
+}
+
+/* ================= HEADER ================= */
+
+#header{
+    position:fixed;
+    width:100%;
+    background:white;
+    border-bottom:1px solid #ddd;
+    z-index:100;
+}
+
+.navbar{
+    max-width:1200px;
+    height:90px;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    width:300px;
+}
+
+.navbar ul{
+    display:flex;
+}
+
+.navbar ul li a{
+    margin:0 20px;
+    color:var(--dark-gray);
+    font-size:18px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    transition:.4s;
+}
+
+.navbar ul li a:hover{
+    color:var(--light-brown);
+}
+
+
+div{
+    display: flex;
+}
+
+.head{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40vh;
+}
+
+.para{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    bottom: 80px;
+    font-size: larger;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: oblique;
+}
+
+.map{
+    position: relative;
+    bottom:20px ;
+    left: 50px;
+}
+
+.booking{
+    width: 500px;
+    margin: 120px auto;
+    padding: 30px;
+    position: relative;
+     left: 400px;
+     bottom: 550px;
+
+    background-color: white;
+    border-radius: 20px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
+}
+
+.booking h2{
+    text-align: center;
+    margin-bottom: 25px;
+    color: #444;
+}
+
+.booking label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.booking input[type="email"],
+.booking input[type="tel"],
+.booking input[type="date"]{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+
+    border: 1px solid #ccc;
+    border-radius: 10px;
+
+    outline: none;
+    transition: .3s;
+}
+
+.booking input:focus{
+    border-color: burlywood;
+    box-shadow: 0 0 10px rgba(222,184,135,.5);
+}
+
+.confirm{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    margin-bottom: 25px;
+}
+
+.confirm label{
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 1.5;
+}
+
+.payment-links{
+    margin: 20px 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.payment-links a{
+    text-decoration: none;
+    color: peru;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.payment-links a:hover{
+    color: chocolate;
+}
+
+.booking button{
+    width: 100%;
+    padding: 12px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: burlywood;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.booking button:hover{
+    background: chocolate;
+}

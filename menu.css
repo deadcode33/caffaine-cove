@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Oswald:wght@200..700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --bg-color:rgb(237,235,235);
+    --bg-secondary:rgb(248,248,248);
+    --dark-gray:rgb(101,100,100);
+    --light-brown:rgb(244,244,162);
+    --black:rgb(34,34,34);
+}
+
+body{
+    font-family:"Libre Baskerville",serif;
+    background-color:var(--bg-color);
+}
+
+h1,h2,h3{
+    font-family:"Oswald",sans-serif;
+}
+
+ul{
+    list-style:none;
+}
+
+a{
+    text-decoration:none;
+}
+
+/* ================= HEADER ================= */
+
+#header{
+    position:fixed;
+    width:100%;
+    background:white;
+    border-bottom:1px solid #ddd;
+    z-index:100;
+}
+
+.navbar{
+    max-width:1200px;
+    height:90px;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    width:300px;
+}
+
+.navbar ul{
+    display:flex;
+}
+
+.navbar ul li a{
+    margin:0 20px;
+    color:var(--dark-gray);
+    font-size:18px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    transition:.4s;
+}
+
+.navbar ul li a:hover{
+    color:var(--light-brown);
+}
+
+/* ================= TITLE ================= */
+
+#menu-title h1{
+    position:relative;
+    top:120px;
+    left:550px;
+    animation:move 3s linear infinite alternate;
+}
+
+#menu-icon{
+    height:40px;
+
+    position:absolute;
+    top:180px;
+    left:650px;
+}
+
+@keyframes move{
+
+    from{
+        transform:translateX(0);
+    }
+
+    to{
+        transform:translateX(55px);
+    }
+
+}
+
+/* ================= MENU ================= */
+
+.container{
+    width:100%;
+}
+
+.menu-items{
+    margin-top:180px;
+}
+
+/* ================= CARD ================= */
+
+.menu-card{
+    width:450px;
+    height:200px;
+
+    background:whitesmoke;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+
+    margin:40px auto;
+
+    position:relative;
+}
+
+.menu-card img{
+    height:160px;
+
+    position:relative;
+    top:20px;
+    left:5px;
+}
+
+.menu-card h3{
+    position:absolute;
+    top:25px;
+    left:250px;
+}
+
+.menu-card p{
+    position:absolute;
+    top:70px;
+    left:170px;
+
+    line-height:1.5;
+}
+
+.button{
+    width:120px;
+    height:35px;
+
+    border:none;
+    border-radius:20px;
+
+    background:blanchedalmond;
+    color:rgb(118,118,30);
+
+    cursor:pointer;
+
+    position:absolute;
+    bottom:20px;
+    right:30px;
+
+    transition:.3s;
+}
+
+.button:hover{
+    background:ghostwhite;
+}
